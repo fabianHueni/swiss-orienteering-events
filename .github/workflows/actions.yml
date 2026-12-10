@@ -17,14 +17,14 @@ jobs:
     steps:
       # 1. Setup
       - name: Checkout repo content
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           # Use fetch-depth 0 to ensure we can push back to the branch
           fetch-depth: 0 
 
       # 2. Python Section: Download Events
       - name: Setup Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.13'
           cache: 'pip'
@@ -53,9 +53,9 @@ jobs:
 
       # 4. Node.js Section: Build Vue Project
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
-          node-version: 20 # Updated to current LTS
+          node-version: 24 # Current LTS
           cache: 'npm'
 
       - name: Install dependencies
