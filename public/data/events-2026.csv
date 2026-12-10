@@ -190,9 +190,9 @@ unique_id;date;duration;kind;day_night;national;region;type;event_name;event_lin
 13180;2026-11-21;1;foot;day;0;BE/SO;Adm;Zentralkurs;;Swiss Orienteering;i.d.R. Magglingen;i.d.R. Magglingen;;;;0;2026-01-23 09:10:36
 13458;2026-11-21;1;foot;day;0;NOS;175;Wiler Indoor OL;https://indoor.olregiowil.ch/;OL Regio Wil;Kanti Wil;Wil;720925;257650;;2;2026-10-14 01:18:54
 13181;2026-11-28;1;foot;day;0;BE/SO;Adm;Veranstalter-Tagung;https://www.swiss-orienteering.ch/de/wettkaempfe/veranstalter/veranstaltertagung.html;Swiss Orienteering;Olten;FHNW Olten;635712;244102;;0;2026-10-08 16:41:48
-13684;2026-12-05;1;foot;day;0;ZS;;20. Zuger Samichlaus OL;https://www.olv-zug.ch/clubdesk/fileservlet?type=file&id=1000759&s=djEth0YyUh_hLtBotEtyfhH3lkrkkYhkzc__1-4k9FsnDlI=;OLV Zug;Steinhauserwald;Steinhausen;;;2026-12-01;3;2026-10-26 00:43:15
-13695;2026-12-12;1;ski;day;1;ZS;**A;Sprint Ski-OL Realp/Opening, Ski-OL Cup 1;;Ski-O Swiss;Realp;Davos Dorf;;;;0;2026-09-17 18:23:30
-13697;2026-12-13;1;ski;day;1;ZS;**A;Sprint Ski-OL Realp, Ski-OL Cup 2;;Ski-O Swiss;Realp;Davos Dorf;;;;0;2026-09-17 18:24:57
-13793;2026-12-20;1;foot;day;0;BE/SO;;Heiliger Morgen Sprint;https://www.olnorska.ch/;Niggli Events;Bern Neufeld;Bern Neufeld;;;;0;2026-11-08 12:18:30
-13693;2026-12-29;1;ski;day;1;SR;**A;Baschi Sprint Ski-OL, Ski-OL Cup 3;;Ski-O Swiss;Goms-Biel;Davos Dorf;;;;0;2026-09-17 18:19:25
-13694;2026-12-30;1;ski;day;1;SR;**A;Gommer Ski-OL, Ski-OL Cup 4;;Ski-O Swiss;Goms-Biel;Davos Dorf;;;;0;2026-09-17 18:21:07
+13684;2026-12-05;1;foot;day;0;ZS;;20. Zuger Samichlaus OL;https://www.olv-zug.ch/clubdesk/fileservlet?type=file&id=1000759&s=djEth0YyUh_hLtBotEtyfhH3lkrkkYhkzc__1-4k9FsnDlI=;OLV Zug;Steinhauserwald;Steinhausen;;;2026-12-01;5;2026-11-14 23:42:50
+13695;2026-12-12;1;ski;day;1;ZS;**A;Sprint Ski-OL Realp/Opening, Ski-OL Cup 1;https://www.ski-o-swiss.ch/ausschreibung?event=2627_realp;Ski-O Swiss;Realp;Realp;681650;161375;2026-12-09;2;2026-11-14 23:51:02
+13697;2026-12-13;1;ski;day;1;ZS;**A;Sprint Ski-OL Realp, Ski-OL Cup 2;https://www.ski-o-swiss.ch/ausschreibung?event=2627_realp;Ski-O Swiss;Realp;Realp;681650;161375;2026-12-09;2;2026-11-14 23:51:06
+13793;2026-12-20;1;foot;day;0;BE/SO;;Heiliger Morgen Sprint;https://bern-by-night.ch/wp-content/uploads/2026_Ausschreibung_Heiliger-Morgen-Sprint.pdf;Niggli Events;Bern Neufeld;Bern Neufeld;;;2026-12-16;2;2026-11-28 02:55:11
+13693;2026-12-29;1;ski;day;1;SR;**A;Baschi Sprint Ski-OL, Ski-OL Cup 3;https://www.ski-o-swiss.ch/ausschreibung?event=2627_goms;Ski-O Swiss;Goms-Biel;Biel (Goms VS);659975;145150;2026-12-23;2;2026-11-14 23:51:09
+13694;2026-12-30;1;ski;day;1;SR;**A;Gommer Ski-OL, Ski-OL Cup 4;https://www.ski-o-swiss.ch/ausschreibung?event=2627_goms;Ski-O Swiss;Goms-Biel;Biel (Goms VS);659975;145150;2026-12-23;2;2026-11-14 23:51:11
