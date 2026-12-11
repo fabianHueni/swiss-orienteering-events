@@ -36,11 +36,15 @@ unique_id;date;duration;kind;day_night;national;region;type;event_name;event_lin
 13438;2027-03-29;1;foot;day;0;BE/SO;*;56. Berner Einzel OL;https://www.olgbern.ch/;OLG Bern;Les Breuleux ;Les Breuleux ;;;;0;2026-09-10 09:36:43
 13704;2027-03-29;1;foot;day;0;NOS;*;72. Weinfelder OL;;thurgorienta;Ottenberg Ost-Nord;;;;;0;2026-09-26 15:32:24
 13850;2027-04-03;1;foot;day;0;BE/SO;;White Tigers Retro OL;https://www.olbielseeland.ch;ol.biel.seeland;Längholz;Biel, SH Linde;;;;0;2026-11-15 09:38:46
+13923;2027-04-03;1;bike;day;0;AUSL.;SC301;Weekend Côte d Or MTBO Dijon Massenstart;https://mtborga21.wixsite.com/comtbom2027;VALLEE DE L OUCHE;Chenôve (F);Chenôve (F);;;;2;2026-12-11 11:48:55
 13439;2027-04-04;1;foot;day;0;BE/SO;*;65. Oberwiler OL;https://www.olgoberwil.ch;OLG Oberwil;Grabenoeli-grosser Stein;Oberwil;597650;219600;;0;2026-11-15 21:06:09
+13924;2027-04-04;1;bike;day;0;AUSL.;SC302;Weekend Côte d Or MTBO Dijon Mittel;https://mtborga21.wixsite.com/comtbom2027;VALLEE DE L OUCHE;Chenôve (F);Chenôve (F);;;;2;2026-12-11 11:49:15
+13925;2027-04-10;1;bike;day;0;AUSL.;SC303;Ticino River MTBO Meeting;;A.S.D. NIRVANA VERDE;Como (I);Como (I);;;;2;2026-12-11 11:49:28
 13441;2027-04-11;1;foot;day;0;BE/SO;*;71. Bucheggberger OL;https://www.bucheggbergerol.ch;Bucheggberger OL;Flüeli-Eggholz;Schnottwil;596200;217825;;0;2026-10-17 18:38:24
 13625;2027-04-11;1;foot;day;0;ZH/SH;*;58. Welsiker OL;https://www.welsikon.ch;OLG Welsikon;Seuzach;Seuzach;697125;266275;;2;2026-12-11 00:48:38
 13705;2027-04-11;1;foot;day;0;NOS;*;77. St. Galler OL;;OLG St.Gallen/Appenzell;Eggen;;;;;0;2026-09-26 15:37:42
 13714;2027-04-11;1;foot;day;0;TI;;3. TMO UNITAS Middle Novaggio;https://www.asti-ticino.ch/co/index.php?folder=new&main=new;UNITAS Malcantone;Novaggio;;;;2027-04-04;5;2026-09-30 09:50:14
+13926;2027-04-11;1;bike;day;0;AUSL.;SC304;Ticino River MTBO Meeting;;A.S.D. NIRVANA VERDE;Como (I);Como (I);;;;0;2026-12-11 11:49:50
 13671;2027-04-17;1;foot;day;0;SR;*;66. CO du CA Rosé;https://ca-rosé.ch/;CA Rosé;Montagne de Lussy;Villaz-st-Pierre;;;;0;2026-08-26 15:41:13
 13686;2027-04-17;1;foot;day;0;AG;;Seetaler Schüler OL;;OLK Argus;Liebegg Süd;;;;;0;2026-09-16 06:43:17
 13715;2027-04-18;1;foot;day;0;TI;;4. TMO GOLD CT Sprint Airolo;https://www.asti-ticino.ch/co/index.php?folder=new&main=new;GOLD Savosa;Airolo;;;;2027-04-11;5;2026-09-30 09:52:35
@@ -63,6 +67,8 @@ unique_id;date;duration;kind;day_night;national;region;type;event_name;event_lin
 13825;2027-05-20;1;foot;day;0;BE/SO;Adm;Testlauf Mittel Elite;;Swiss-Orienteering;Gibelegg;;;;;0;2026-11-11 15:44:03
 13385;2027-05-22;1;foot;day;1;ZH/SH;SSM;Schweizer Sprint-Staffel-Meisterschaft;;OL Zimmerberg;Oberrieden;;;;;0;2025-11-06 20:40:15
 13386;2027-05-23;1;foot;day;1;ZH/SH;SPM;Schweizer Sprint-OL Meisterschaft;;OLG Zürich;Stadt Zürich;;682750;248000;2027-05-10;5;2026-12-09 03:07:36
+13929;2027-05-29;1;bike;day;0;SR;SC305;Weekend Vionnaz Langdistanz;;Nicolas Pinsard, Bike Kommission;Vionnaz;Vionnaz;;;;2;2026-12-11 11:50:13
+13930;2027-05-30;1;bike;day;0;SR;SC306;Weekend Vionnaz Doppelsprint;;Nicolas Pinsard, Bike Kommission;Vionnaz;Vionnaz;;;;0;2026-12-11 11:50:37
 13699;2027-06-01;1;foot;day;0;AG;;Aargauer sCOOL-Cup;;AOLV;Pferderennbahn Aarau;;;;;0;2026-09-22 22:58:35
 13509;2027-06-06;1;foot;day;0;NWS;*;4. Lauf EGK OL-Sprint Cup;;OLG Basel / OLC Binningen;Arlesheim;;;;;5;2026-03-19 22:34:35
 13606;2027-06-06;1;foot;day;0;AG;*;Wiggertaler OL;;OLK Wiggertal;Oftringen Dorf;Oftringen;;;;0;2026-08-03 09:50:36
@@ -110,7 +116,7 @@ unique_id;date;duration;kind;day_night;national;region;type;event_name;event_lin
 13746;2027-09-04;1;foot;day;0;SR;S;37. Harzer-Staffel;https://www.omstrom.ch/;OLC Omström Sense;Schwarzenburgerland;;;;;0;2026-10-28 17:17:43
 13828;2027-09-04;1;foot;day;0;BE/SO;Adm;Testlauf Sprint - Elite;;Swiss-Orienteering;Burgdorf;;;;;0;2026-11-11 15:45:22
 13868;2027-09-04;1;foot;day;0;BE/SO;;Publikumslauf zu Testlauf Elite;https://www.olregioburgdorf.ch;OL Regio Burgdorf;Burgdorf-Gyrischachen;Burgdorf;;;;0;2026-11-17 20:59:31
-13662;2027-09-05;1;bike;day;0;NWS;SC;13.  Nordwestschweizer Bike-OL (SM Langdistanz);;Bike-O Nordwestschweiz;Röseren;Nuglar;619248;257935;;2;2026-07-06 17:46:25
+13662;2027-09-05;1;bike;day;0;NWS;SC307;13.  Nordwestschweizer Bike-OL (SM Langdistanz);;Bike-O Nordwestschweiz;Röseren;Nuglar;619248;257935;;2;2026-12-11 11:51:06
 13443;2027-09-05;1;foot;day;0;BE/SO;*;57. Emmentaler OL;https://www.olgskandia.ch;OLG Skandia;Bowil-Gauchern;Bowil;;;;0;2026-09-10 16:23:59
 13698;2027-09-05;1;foot;day;0;ZH/SH;*;49. Pfäffiker-OL;;OLG Pfäffikon;Isikerberg;Hittnau;704725;246900;2027-09-02;2;2026-11-04 01:11:57
 13387;2027-09-11;1;foot;day;1;BE/SO;MOM;Schweizer Mitteldistanz-OL Meisterschaft;;ol norska;Geissrügge;;;;;0;2026-11-17 11:37:30
