@@ -2,12 +2,14 @@ unique_id;date;duration;kind;day_night;national;region;type;event_name;event_lin
 13685;2027-01-09;1;foot;day;0;AG;S;43. Treslag-Staffel;;Cordoba OLC Junior Team;Talhau;Stetten;665867;249492;;2;2026-10-29 07:34:21
 13664;2027-01-10;1;foot;day;0;ZH/SH;*;Winter Stadt OL;https://kapreolo.ch/wettkampfe/winter-stadt-ol.html;OLC Kapreolo;Bassersdorf;Bassersdorf;;;;2;2026-12-09 03:07:32
 13422;2027-01-16;1;foot;day;0;BE/SO;S;Metsässä 10;https://www.olnorska.ch/;Niggli Events / ol norska;Utzigenwull;;;;;2;2026-11-26 15:53:02
+13735;2027-01-16;1;foot;day;0;BE/SO;Adm;Kärtelertagung;;Swiss Orienteering;Olten;FHNW Olten;635715;244105;;0;2026-10-13 08:02:30
 13566;2027-01-17;1;foot;day;0;NWS;;Swiss Billygoat Run ;;OLV Baselland;Möhlin Forst;;;;;5;2026-03-19 22:33:47
 13461;2027-01-23;1;foot;day;0;NWS;;Basler Winter-OL;;OLG Basel;Rütihard;;614600;264450;2027-01-20;5;2026-09-22 01:56:59
 13463;2027-01-30;1;foot;day;0;NWS;*;501. muba-OL;;OLC Binningen;Allschwilerwald;;;;;0;2025-11-24 23:09:58
 13690;2027-01-31;1;foot;day;0;ZH/SH;;3. Zürcher Indoor OL;https://www.olgzurich.ch/clubdesk/fileservlet?type=file&id=1001255&s=djEtsmeRnAYNqYDzdfVPfAyT2F67Rzfhb6gloKMDJnjDIz8=;OLG Zürich;Universität Irchel;Zürich;683600;250325;2027-01-27;2;2026-12-20 14:10:38
 13916;2027-02-06;1;ski;day;1;GL/GR;**A;3. S-chanfer Ski-OL Sprint, SM Kurz, Cup 5;;Ski-O Swiss;S-chanf - Flin;S-chanf;;;;0;2026-12-09 18:01:45
 13918;2027-02-07;1;ski;day;1;GL/GR;**A;9. Engadiner Ski-OL, SM Lang, Cup 6;;Ski-O Swiss;S-chanf - Flin;S-chanf;;;;0;2026-12-09 18:01:55
+13861;2027-02-20;1;foot;day;0;ZS;Adm;Grundkurs Sprint-OL-Karte;https://www.swiss-orienteering.ch/de/grundkurs-sprint-ol-karte-herstellen;Swiss Orienteering FG Karten;Campus Sursee;Sursee;649287;223756;;0;2026-11-16 11:15:04
 13587;2027-02-21;1;foot;day;0;GL/GR;*;12. Churer Stadt OL;https://www.olg-chur.ch/images/downloads/Veranstaltungen/Ausschreibungen/2027_Churer_Stadt_OL_Ausschreibung.pdf;OLG Chur;Churer Altstadt;;758900;191600;2027-02-15;2;2026-10-26 20:28:35
 13462;2027-02-23;1;foot;night;0;NWS;;Riehener Nacht-OL, 1. Lauf EGK OL-Sprint-Cup;;OLG Basel;Riehen;;;;;0;2025-11-24 23:07:16
 13563;2027-02-27;1;foot;day;0;NWS;*;Baselbieter Einzel-OL;;OLV Baselland;Kei-Tiersteinberg;;;;;5;2026-02-09 22:08:33
@@ -18,6 +20,7 @@ unique_id;date;duration;kind;day_night;national;region;type;event_name;event_lin
 13432;2027-03-06;1;foot;night;0;BE/SO;;Burgdorfer Nacht OL;https://olregioburgdorf.ch/;OL Regio Burgdorf;Etzelkofen-Grafenried;Grafenried;;;;0;2026-11-08 12:19:55
 13548;2027-03-06;1;foot;day;0;AG;*;19. bussola ol;;bussola ok;Erdmannlistein;Wohlen;663800;244200;;0;2026-05-03 19:09:45
 13711;2027-03-06;1;foot;day;0;TI;;1. TMO CO UTOE Sprint Biasca;https://www.asti-ticino.ch/co/index.php?folder=new&main=new;CO UTOE Bellinzona;Biasca;;;;2027-02-28;5;2026-11-08 13:02:34
+13804;2027-03-06;1;foot;day;0;NOS;Adm;Delegiertenversammlung;;Swiss-Orienteering;Weinfelden;Weinfelden;;;;0;2026-11-10 17:08:11
 13908;2027-03-06;1;foot;day;0;SR;;107. CO populaire;https://www.care-vevey-orientation.ch/;CARE Vevey-Orientation;Mont-Pèlerin / Chardonne;;;;;0;2026-12-02 17:26:57
 13433;2027-03-07;1;foot;day;0;BE/SO;*;66. Hindelbanker OL;https://olregioburgdorf.ch/;OL Regio Burgdorf;Etzelkofen-Grafenried;Grafenried;;;;0;2026-03-29 10:25:56
 13712;2027-03-07;1;foot;day;0;TI;;2. TMO GOV Middle Aurigeno;https://www.asti-ticino.ch/co/index.php?folder=new&main=new;GOV Vallemaggia;Aurigeno;;;;2027-02-28;5;2026-11-08 13:02:24
@@ -54,6 +57,7 @@ unique_id;date;duration;kind;day_night;national;region;type;event_name;event_lin
 13442;2027-04-25;1;foot;day;0;BE/SO;*;71. Huttwiler OL;https://www.oloberaargau.ch/;OL Oberaargau;Lotzwil;SH Lotzwil;;;;0;2026-03-29 09:41:41
 13572;2027-04-25;1;foot;day;0;NWS;*;Baselbieter Dorf-OL / 2. Lauf EGK OL-Sprint-Cup;;OLG Kakowa;Augarten;;;;;5;2026-02-11 21:40:26
 13669;2027-04-25;1;foot;day;0;ZH/SH;*;53. Galgener OL;;OLG Galgenen;Einsiedeln;Einsiedeln;;;;0;2026-08-07 20:54:48
+13824;2027-04-25;1;foot;day;0;AG;Adm;Testlauf Mittel EYOC / JWOC;;Swiss-Orienteering;Saalhöchi;;;;;0;2026-11-11 15:43:53
 13739;2027-04-27;1;foot;day;0;NWS;;sCOOL-CUP NWS;;ROLV NWS;Lausen;;;;;0;2026-10-20 18:43:33
 13933;2027-04-30;1;foot;day;0;NOS;;3. Lauf Öpfel-Trophy;https://oepfel-trophy.ch/;OL Regio Wil;Rickenbach;Schulzentrum Ägelsee Wilen;;;;0;2026-12-12 23:16:02
 13716;2027-05-02;1;foot;day;0;TI;;5. TMO ASCO Long Isone Nord;https://www.asti-ticino.ch/co/index.php?folder=new&main=new;ASCO Lugano;Cimadera;;;;2027-04-25;5;2026-11-08 13:03:55
@@ -66,6 +70,7 @@ unique_id;date;duration;kind;day_night;national;region;type;event_name;event_lin
 13680;2027-05-16;1;foot;day;0;BE/SO;S;64. Pfingststaffel;https://www.olgbern.ch/;OLG Bern;Malleray/Bévilard ;Malleray/Bévilard ;;;;0;2026-09-10 09:42:29
 13717;2027-05-16;1;foot;day;0;TI;;6. TMO CO AGET KO Sprint;https://www.asti-ticino.ch/co/index.php?folder=new&main=new;CO AGET Lugano;Giubiasco, Monte Carasso;;;;2027-05-07;5;2026-11-08 13:03:27
 13681;2027-05-17;1;foot;day;0;BE/SO;S;64. Pfingststaffel;https://www.olgbern.ch/;OLG Bern;Malleray/Bévilard ;Malleray/Bévilard ;;;;0;2026-09-10 09:44:22
+13825;2027-05-20;1;foot;day;0;BE/SO;Adm;Testlauf Mittel Elite;;Swiss-Orienteering;Gibelegg;;;;;0;2026-11-11 15:44:03
 13934;2027-05-21;1;foot;day;0;NOS;*;4. Lauf Öpfel-Trophy;https://oepfel-trophy.ch/;thurgorienta;Gachnang;Turnhalle Gachnang;;;;0;2026-12-12 23:16:10
 13385;2027-05-22;1;foot;day;1;ZH/SH;SSM;Schweizer Sprint-Staffel-Meisterschaft;;OL Zimmerberg;Oberrieden;;;;;0;2025-11-06 20:40:15
 13386;2027-05-23;1;foot;day;1;ZH/SH;SPM;Schweizer Sprint-OL Meisterschaft;;OLG Zürich;Stadt Zürich;;682750;248000;2027-05-10;5;2026-12-09 03:07:36
@@ -116,11 +121,13 @@ unique_id;date;duration;kind;day_night;national;region;type;event_name;event_lin
 13723;2027-08-29;1;foot;day;0;;*;9. TMO O-92 CT Long SanBe Confin;https://www.asti-ticino.ch/co/index.php?folder=new&main=new;O-92 Piano di Magadino;San Bernardino Confin;;;;2027-08-22;5;2026-09-30 10:17:09
 13560;2027-09-01;1;foot;day;0;NWS;;Baselbieter Sommer-OL;;OLV Baselland;Bärefels;;;;;5;2026-02-02 14:21:20
 13856;2027-09-01;1;foot;day;0;BE/SO;;5. Berner Abendlauf;https://www.olgbern.ch;OLG Bern;Winterswil;Schüpfen;;;;0;2026-11-15 09:56:12
+13826;2027-09-03;1;foot;day;0;BE/SO;Adm;Testlauf Sprint - Elite;;Swiss-Orienteering;Münsingen;;;;;0;2026-11-11 15:44:14
 13884;2027-09-03;1;foot;day;0;AG;;bussola Abend OL;;bussola ok;Bremgarten (Sprint);Bremgarten;;;;0;2026-11-25 22:49:38
 13939;2027-09-03;1;foot;day;0;NOS;;10. Lauf Öpfel-Trophy;https://oepfel-trophy.ch/;OL Amriswil;Bussnang;Turnhalle Rothenhausen;;;;0;2026-12-12 23:28:05
 13559;2027-09-04;1;foot;day;0;NWS;*;37. Laufentaler OL;;OLG Laufental-Thierstein;Bueberg;;;;;5;2026-02-02 14:13:33
 13706;2027-09-04;1;foot;day;0;NOS;*;58. Engelburger OL;;OLG St.Gallen/Appenzell;Sitterwald;;;;;0;2026-09-26 15:37:26
 13746;2027-09-04;1;foot;day;0;SR;S;37. Harzer-Staffel;https://www.omstrom.ch/;OLC Omström Sense;Schwarzenburgerland;;;;;0;2026-10-28 17:17:43
+13828;2027-09-04;1;foot;day;0;BE/SO;Adm;Testlauf Sprint - Elite;;Swiss-Orienteering;Burgdorf;;;;;0;2026-11-11 15:45:22
 13868;2027-09-04;1;foot;day;0;BE/SO;;Publikumslauf zu Testlauf Elite;https://www.olregioburgdorf.ch;OL Regio Burgdorf;Burgdorf-Gyrischachen;Burgdorf;;;;0;2026-11-17 20:59:31
 13443;2027-09-05;1;foot;day;0;BE/SO;*;57. Emmentaler OL;https://www.olgskandia.ch;OLG Skandia;Bowil-Gauchern;Bowil;;;;0;2026-09-10 16:23:59
 13662;2027-09-05;1;bike;day;0;NWS;SC307;13.  Nordwestschweizer Bike-OL (SM Langdistanz);;Bike-O Nordwestschweiz;Röseren;Nuglar;619248;257935;;2;2026-12-11 11:51:06
@@ -151,4 +158,9 @@ unique_id;date;duration;kind;day_night;national;region;type;event_name;event_lin
 13423;2027-10-31;1;foot;day;0;BE/SO;T;84. Berner Team OL;;ol.biel.seeland / BOLV;Schaltenrain;Ins;;;;0;2026-11-17 20:43:36
 13709;2027-10-31;1;foot;day;0;NOS;*;73. Amriswiler OL;;OL Amriswil;Biessenhofer Wald;Zihlschlacht;;;;0;2026-09-26 15:41:36
 13731;2027-10-31;1;foot;day;0;ZH/SH;*;48. Säuliämtler OL / JOM-Schlusslauf;;OLG Säuliamt;Litzibuch;Oberwil-Lieli;;;;0;2026-10-06 20:53:32
+13807;2027-11-06;1;foot;day;0;BE/SO;Adm;Präsidiumskonferenz;;Swiss-Orienteering;Olten;Olten;;;;0;2026-11-10 17:10:44
+13809;2027-11-13;1;foot;day;0;BE/SO;Adm;O-Fest;;Swiss-Orienteering;Tbd;Tbd;;;;0;2026-11-10 17:12:25
 13396;2027-11-14;1;foot;day;1;NOS;TOM;Schweizer Team-OL Meisterschaft;;thurgorienta;Hohenklingen;;;;;0;2026-03-24 19:24:29
+13810;2027-11-19;1;foot;day;0;BE/SO;Adm;Zentralkurs;;Swiss-Orienteering;Tbd;Tbd;;;;0;2026-11-10 17:14:11
+13811;2027-11-20;1;foot;day;0;BE/SO;Adm;Zentralkurs;;Swiss-Orienteering;Tbd;Tbd;;;;0;2026-11-10 17:15:47
+13812;2027-11-27;1;foot;day;0;GL/GR;Adm;Veranstaltertagung;;Swiss-Orienteering;Olten;Olten;;;;0;2026-11-10 17:17:27
