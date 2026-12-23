@@ -10,7 +10,7 @@ unique_id;date;duration;kind;day_night;national;region;type;event_name;event_lin
 13916;2027-02-06;1;ski;day;1;GL/GR;**A;3. S-chanfer Ski-OL Sprint, SM Kurz, Cup 5;;Ski-O Swiss;S-chanf - Flin;S-chanf;;;;0;2026-12-09 18:01:45
 13918;2027-02-07;1;ski;day;1;GL/GR;**A;9. Engadiner Ski-OL, SM Lang, Cup 6;;Ski-O Swiss;S-chanf - Flin;S-chanf;;;;0;2026-12-09 18:01:55
 13861;2027-02-20;1;foot;day;0;ZS;Adm;Grundkurs Sprint-OL-Karte;https://www.swiss-orienteering.ch/de/grundkurs-sprint-ol-karte-herstellen;Swiss Orienteering FG Karten;Campus Sursee;Sursee;649287;223756;;0;2026-11-16 11:15:04
-13587;2027-02-21;1;foot;day;0;GL/GR;*;12. Churer Stadt OL;https://www.olg-chur.ch/images/downloads/Veranstaltungen/Ausschreibungen/2027_Churer_Stadt_OL_Ausschreibung.pdf;OLG Chur;Churer Altstadt;;758900;191600;2027-02-15;2;2026-10-26 20:28:35
+13587;2027-02-21;1;foot;day;0;GL/GR;*;12. Churer Stadt OL;https://www.olg-chur.ch/images/downloads/Veranstaltungen/Ausschreibungen/2027_Churer_Stadt_OL_Ausschreibung.pdf;OLG Chur;Churer Altstadt;;758900;191600;2027-02-15;2;2026-12-22 18:45:25
 13462;2027-02-23;1;foot;night;0;NWS;;Riehener Nacht-OL, 1. Lauf EGK OL-Sprint-Cup;;OLG Basel;Riehen;;;;;0;2025-11-24 23:07:16
 13563;2027-02-27;1;foot;day;0;NWS;*;Baselbieter Einzel-OL;;OLV Baselland;Kei-Tiersteinberg;;;;;5;2026-02-09 22:08:33
 13798;2027-02-27;1;foot;night;0;BE/SO;;Biberister Nacht OL;https://olgbiberistso.ch/;OLG Biberist;Leewald;Oberdorf;;;;0;2026-11-08 12:27:00
@@ -30,7 +30,7 @@ unique_id;date;duration;kind;day_night;national;region;type;event_name;event_lin
 13464;2027-03-14;1;foot;day;0;NWS;*;Basler Einzel-OL;;OLG Basel;Steppberg;;;;;0;2025-11-24 23:11:56
 13659;2027-03-14;1;foot;day;0;ZH/SH;*;49. Wisliger OL;https://www.olg-wislig.ch;OLG Weisslingen;Weisslingen-Kyburg;Weisslingen;;;;2;2026-12-05 16:59:25
 13383;2027-03-20;1;foot;day;1;AG;**A;Nationaler OL Mitteldistanz;;OLK Argus;Lind / Birch;;;;;0;2025-11-06 20:40:48
-13384;2027-03-21;1;foot;day;1;AG;LOM;Schweizer Langdistanz-OL Meisterschaft;;OLK Argus;Rietenberg;;;;;0;2025-11-06 20:40:39
+13384;2027-03-21;1;foot;day;1;AG;LOM;Schweizer Langdistanz-OL Meisterschaft;;OLK Argus;Rietenberg;;;;;0;2026-12-22 18:47:01
 13437;2027-03-27;1;foot;day;0;BE/SO;S;48. Osterstaffel;https://www.olnorska.ch/;ol norska;Schönenwasen;Brätlistelle Schönenwasen;;;;2;2026-12-11 00:48:41
 13438;2027-03-29;1;foot;day;0;BE/SO;*;56. Berner Einzel OL;https://www.olgbern.ch/;OLG Bern;Les Breuleux ;Les Breuleux ;;;;0;2026-09-10 09:36:43
 13575;2027-03-29;1;foot;day;0;AG;*;52. Suhrentaler OL;;OLG Suhr;Distelberg;Unterentfelden;645620;246400;;0;2026-02-21 08:49:41
