@@ -1,11 +1,11 @@
 unique_id;date;duration;kind;day_night;national;region;type;event_name;event_link;club;map;location;coord_x;coord_y;deadline;entryportal;last_modification
 13685;2027-01-09;1;foot;day;0;AG;S;43. Treslag-Staffel;;Cordoba OLC Junior Team;Talhau;Stetten;665867;249492;;2;2026-10-29 07:34:21
-13664;2027-01-10;1;foot;day;0;ZH/SH;*;Winter Stadt OL;https://kapreolo.ch/wettkampfe/winter-stadt-ol.html;OLC Kapreolo;Bassersdorf;Bassersdorf;;;;2;2026-12-09 03:07:32
+13664;2027-01-10;1;foot;day;0;ZH/SH;*;Winter Stadt OL;https://kapreolo.ch/wettkampfe/winter-stadt-ol.html;OLC Kapreolo;Bassersdorf;Bassersdorf;;;;2;2026-12-29 11:10:10
 13422;2027-01-16;1;foot;day;0;BE/SO;S;Metsässä 10;https://www.olnorska.ch/;Niggli Events / ol norska;Utzigenwull;;;;;2;2026-11-26 15:53:02
 13735;2027-01-16;1;foot;day;0;BE/SO;Adm;Kärtelertagung;;Swiss Orienteering;Olten;FHNW Olten;635715;244105;;0;2026-10-13 08:02:30
-13566;2027-01-17;1;foot;day;0;NWS;;27. Swiss Billygoat Run;https://ol-events.ch/media/show/3994/Ausschreibung_Billygoat_2027_A4.pdf;OLV Baselland;Möhlin Forst;Möhlin;;;2027-01-11;5;2026-12-24 12:54:28
+13566;2027-01-17;1;foot;day;0;NWS;;27. Swiss Billygoat Run;https://ol-events.ch/media/show/3994/Ausschreibung_Billygoat_2027_A4.pdf;OLV Baselland;Möhlin Forst;Möhlin;630550;269755;2027-01-11;5;2026-12-29 11:16:24
 13461;2027-01-23;1;foot;day;0;NWS;;Basler Winter-OL;;OLG Basel;Rütihard;;614600;264450;2027-01-20;5;2026-09-22 01:56:59
-13463;2027-01-30;1;foot;day;0;NWS;*;501. muba-OL;;OLC Binningen;Allschwilerwald;;;;;0;2025-11-24 23:09:58
+13463;2027-01-30;1;foot;day;0;NWS;*;501. muba-OL;;OLC Binningen;Allschwilerwald Süd;Biel-Benken BL;606365;261825;2027-01-27;5;2026-12-29 15:06:11
 13690;2027-01-31;1;foot;day;0;ZH/SH;;3. Zürcher Indoor OL;https://www.olgzurich.ch/clubdesk/fileservlet?type=file&id=1001255&s=djEtsmeRnAYNqYDzdfVPfAyT2F67Rzfhb6gloKMDJnjDIz8=;OLG Zürich;Universität Irchel;Zürich;683600;250325;2027-01-27;2;2026-12-20 14:10:38
 13916;2027-02-06;1;ski;day;1;GL/GR;**A;3. S-chanfer Ski-OL Sprint, SM Kurz, Cup 5;;Ski-O Swiss;S-chanf - Flin;S-chanf;;;;0;2026-12-09 18:01:45
 13918;2027-02-07;1;ski;day;1;GL/GR;**A;9. Engadiner Ski-OL, SM Lang, Cup 6;;Ski-O Swiss;S-chanf - Flin;S-chanf;;;;0;2026-12-09 18:01:55
