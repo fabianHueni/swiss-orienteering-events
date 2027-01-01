@@ -1,0 +1,65 @@
+unique_id;date;duration;kind;day_night;national;region;type;event_name;event_link;club;map;location;coord_x;coord_y;deadline;entryportal;last_modification
+13813;2028-01-14;1;foot;day;0;BE/SO;Adm;Kärteler-Tagung;;Swiss-Orienteering;Tbd;Tbd;;;;0;2026-11-10 17:19:17
+13833;2028-01-15;1;foot;day;0;BE/SO;S;Metsässe #11;https://www.olnorska.ch;Niggli Events / ol norska;Worbberg;;;;;0;2026-11-29 10:04:49
+13782;2028-01-22;1;foot;day;0;NWS;;Basler Winter OL;;OLG Basel;DreiLänderGarten;;;;;5;2026-11-07 11:57:12
+13783;2028-01-29;1;foot;day;0;NWS;*;muba-OL;;OLC Binningen;Allschwilerwald-Süd;;;;;5;2026-11-07 11:59:34
+13877;2028-02-20;1;foot;day;0;NWS;*;Basler Einzel-OL;;OLG Basel;Rheinfelderberg;;;;;5;2026-11-23 20:59:56
+13814;2028-03-04;1;foot;day;0;ZH/SH;Adm;Delegiertenversammlung;;Swiss-Orienteering;Winterthur;Winterthur;;;;0;2026-11-10 17:32:15
+13835;2028-03-05;1;foot;day;0;BE/SO;*;72. Bucheggberger OL;https://www.bucheggbergerol.ch/joomla/;Bucheggberger OL;Flueli-Eggholz;Aetikofen;;;;0;2026-11-14 16:45:02
+13889;2028-03-10;1;foot;night;0;BE/SO;b;Berner Nacht OL;https://www.olgbern.ch/;OLG Bern;Forst;Rosshäusern;;;;0;2026-11-29 10:11:31
+13836;2028-03-12;1;foot;day;0;BE/SO;*;67. Hindelbanker OL;https://www.olregioburgdorf.ch;OL Regio Burgdorf;Utzigenwull;Utzigen;;;;0;2026-11-14 16:48:21
+13888;2028-03-17;1;foot;night;0;BE/SO;b;norska Nacht OL;https://www.olnorska.ch/;ol norska;Locheberg;;;;;0;2026-11-29 10:11:42
+13759;2028-03-19;1;foot;day;1;NWS;**A;Nationaler OL Langdistanz;;OLV Baselland;Sissacherflue-Limperg-Halmet-Grammet;;;;;0;2026-11-06 19:51:04
+13760;2028-03-25;1;foot;day;1;TI;**A;Nationaler OL Mitteldistanz;;ASTi Corsa d'orientamento;Monte San Giorgio;;;;;0;2026-11-06 19:52:56
+13761;2028-03-26;1;foot;day;1;TI;**A;Nationaler OL Sprint;;ASTi Corsa d'orientamento;Mendrisio;;;;;0;2026-11-07 16:42:57
+13767;2028-04-02;1;foot;day;0;ZH/SH;b;Nationale OL-Fünferstaffel;;OLC Kapreolo;Stadlerberg;;;;;0;2026-11-07 17:04:36
+13837;2028-04-02;1;foot;day;0;BE/SO;*;57. Berner Einzel OL;https://www.olgbern.ch;OLG Bern;Forst;Neuenegg;;;;0;2026-11-14 16:52:42
+13762;2028-04-08;1;foot;day;1;BE/SO;**A;Nationaler OL Langdistanz;;OL Oberaargau;Rappenchopf;;;;;0;2026-11-06 19:54:51
+13763;2028-04-09;1;foot;day;1;BE/SO;**A;Nationaler OL Sprint;;OL Oberaargau;Langenthal;;;;;0;2026-11-06 19:55:35
+13846;2028-04-15;1;foot;day;0;BE/SO;S;49. Osterstaffel;https://www.olgskandia.ch;OLG Skandia;Blasenfluh;;;;;0;2026-11-14 17:29:30
+13876;2028-04-16;1;foot;day;0;BE/SO;S;49. Osterstaffel;https://www.olgskandia.ch/;OLG Skandia;Blasenfluh;;;;;0;2026-11-20 18:59:13
+13779;2028-04-29;1;foot;day;0;NWS;*;Rhine-O-Festival;;OLG Kakowa;Augusta Raurica;;;;;0;2026-11-23 21:02:38
+13780;2028-04-30;1;foot;day;0;NWS;*;Rhine-O-Festival;;OLG Basel;Basel City;;;;;5;2026-11-23 21:02:50
+13838;2028-04-30;1;foot;day;0;BE/SO;*;56. Urseller OL;https://www.olnorska.ch;ol norska;Hürnberg;Schlosswil;;;;0;2026-11-14 16:57:39
+13781;2028-05-01;1;foot;day;0;NWS;*;Rhine-O-Festival;;ROLV NWS;Dreispitz;;;;;5;2026-11-23 21:03:02
+13839;2028-05-14;1;foot;day;0;BE/SO;*;22. biel.seeland ol;https://olbielseeland.ch/;ol biel.seeland;Biel Mett;Biel Mett;;;;0;2026-11-14 17:01:49
+13764;2028-05-21;1;foot;day;1;AG;SPM;Schweizermeisterschaft Sprint OL;;OLG Suhr / OLG Rymenzburg;Aarau Altstadt;;;;;0;2026-11-06 19:57:19
+13765;2028-05-21;1;foot;day;1;AG;SSM;Schweizermeisterschaft Sprintstaffel;;OLG Suhr / OLG Rymenzburg;Aarau Telli;;;;;0;2026-11-06 19:58:02
+13766;2028-06-25;1;foot;day;1;AG;SOM;Schweizer Staffel-OL Meisterschaft;;OLK Wiggertal;Munihubel;;;;;0;2026-11-06 19:59:25
+13750;2028-07-16;1;foot;day;0;SR;b;SOW 2028, 1. Etappe;https://swiss-o-week.ch;SOW 2028;Dorf Saas Fee;Saas Fee;;;;0;2026-11-06 12:07:54
+13751;2028-07-17;1;foot;day;0;SR;b;SOW 2028, 2. Etappe;https://swiss-o-week.ch;SOW 2028;Üsserwald;;;;;0;2026-11-06 12:10:46
+13754;2028-07-18;1;foot;day;0;SR;b;SOW 2028, 3. Etappe;;SOW 2028;Innerwald;;;;;0;2026-11-06 12:12:19
+13755;2028-07-20;1;foot;day;0;SR;b;SOW 2028, 4. Etappe;https://swiss-o-week.ch;SOW 2028;Schwarzbergalp;;;;;0;2026-11-06 12:14:08
+13756;2028-07-21;1;foot;day;0;SR;b;SOW 2028, 5. Etappe;https://swiss-o-week.ch;SOW 2028;Kreuzalp;;;;;0;2026-11-06 12:15:55
+13758;2028-07-22;1;foot;day;0;SR;b;SOW 2028, 6. Etappe;;SOW 2028;Hannig;;;;;0;2026-11-06 12:17:21
+13821;2028-08-11;1;foot;day;0;AG;M;Aargauer 3-Tage-OL Etappe 1;;bussola ok / OLK Piz Hasi;Berikon (urban);Berikon;;;;0;2026-11-11 11:52:45
+13790;2028-08-12;1;foot;day;0;BE/SO;T;53. SIMM;https://mountainmarathon.ch/;OK SIMM;Grindelwald;Grindelwald;;;;0;2026-11-07 16:59:07
+13822;2028-08-12;1;foot;day;0;AG;M;Aargauer 3-Tage-OL Etappe 2;;bussola ok / OLK Piz Hasi;Honeret;Berikon;;;;0;2026-11-11 11:54:02
+13791;2028-08-13;1;foot;day;0;BE/SO;T;53. SIMM;https://mountainmarathon.ch/;OK SIMM;Grindelwald;Grindelwald;;;;0;2026-11-07 17:01:35
+13823;2028-08-13;1;foot;day;0;AG;M;Aargauer 3-Tage-OL Etappe 3;;bussola ok / OLK Piz Hasi;Hasenberg (Jagdstart);Berikon;;;;0;2026-11-11 11:54:56
+13841;2028-08-20;1;foot;day;0;BE/SO;*;84. Thuner OL;https://www.olg-thun.ch/;OLG Thun;Honegg;Oberlangenegg;;;;0;2026-11-14 17:14:47
+13878;2028-08-27;1;foot;day;0;NWS;;Basler Sommer-OL;;OLG Basel;Chrischona;;;;;5;2026-11-23 21:01:56
+13768;2028-09-03;1;foot;day;1;AG;LOM;Langdistanz-OL Meisterschaft;;OLC Cordoba;Siggenberg;;;;;0;2026-11-06 20:01:50
+13769;2028-09-10;1;foot;day;1;SR;MOM;Mitteldistanz-OL Meisterschaft;;OLC Omström Sense / CA Rosé;Burgerwald Ost;;;;;0;2026-11-06 20:03:10
+13840;2028-09-24;1;foot;day;0;BE/SO;*;53. Biberister OL;https://olgbiberistso.ch/;OLG Biberist;Corcelles;Cremines Zoo;;;;0;2026-11-14 17:06:20
+13897;2028-09-24;1;foot;day;0;NOS;;1. Etappe Heidiland Orienteering Tour ;;OL-Team Heidiland;tbd;;;;;0;2026-11-30 13:45:57
+13898;2028-09-25;1;foot;day;0;NOS;;2. Etappe Heidiland Orienteering Tour   ;;OL-Team Heidiland;tbd;;;;;0;2026-11-30 13:46:19
+13899;2028-09-26;1;foot;day;0;NOS;;3. Etappe Heidiland Orienteering Tour   ;;OL-Team Heidiland;tbd;;;;;0;2026-11-30 13:46:32
+13900;2028-09-27;1;foot;day;0;NOS;;4. Etappe Heidiland Orienteering Tour   ;;OL-Team Heidiland;tbd;;;;;0;2026-11-30 13:46:45
+13901;2028-09-29;1;foot;day;0;NOS;;5. Etappe Heidiland Orienteering Tour   ;;OL-Team Heidiland;tbd;;;;;0;2026-11-30 13:46:57
+13772;2028-09-30;1;foot;day;1;NOS;**A;Nationaler OL Mitteldistanz;;OL Regio Wil / OLG Stäfa / OL-Team Heidi;Region Bad Ragaz - Pizol;;;;;0;2026-11-29 22:55:34
+13773;2028-10-01;1;foot;day;1;NOS;**A;Nationaler OL Langdistanz;;OL Regio Wil / OLG Stäfa / OL-Team Heidi;Region Bad Ragaz - Pizol;;;;;0;2026-11-29 22:56:05
+13844;2028-10-08;1;foot;day;0;BE/SO;*;55. Hondricher OL;https://www.olghondrich.ch;OLG Hondrich;Wiriehorn;Sporthalle Diemtigtal;;;;0;2026-11-14 17:19:12
+13771;2028-10-14;1;foot;night;1;;NOM;Nacht OL Meisterschaft;;TBD;TBD;;;;;0;2026-11-07 16:43:36
+13845;2028-10-15;1;foot;day;0;BE/SO;*;58. Emmentaler OL;https://www.olgskandia.ch;OLG Skandia;Scheidegg-Horben;Eggiwil;;;;0;2026-11-14 17:23:15
+13892;2028-10-21;1;foot;night;1;;NOM;Nacht OL Meisterschaft;;TBD;TBD;;;;;0;2026-11-29 19:30:44
+13770;2028-10-22;1;foot;day;1;NOS;TOM;Team OL Meisterschaft;;OL Amriswil;Tägerwilerwald;;;;;0;2026-11-07 16:42:26
+13784;2028-10-28;1;foot;day;0;BE/SO;*;15. Regio Olten OL;https://www.olregioolten.ch/;OL Regio Olten;Gäuerban;Wolfwil;;;;0;2026-11-07 15:23:56
+13785;2028-10-29;1;foot;day;0;BE/SO;T;85. Berner Team OL;https://www.olregioolten.ch/;OL Regio Olten / BOLV;Längwald Ost;Wolfwil;;;;0;2026-11-07 17:44:52
+13882;2028-10-29;1;foot;day;0;NWS;T;76. Baselbieter Team-OL;;Sportamt Baselland;Bruderholz;;;;;5;2026-11-23 21:08:37
+13815;2028-11-04;1;foot;day;0;BE/SO;Adm;Präsidiumskonferenz;;Swiss-Orienteering;Tbd;Tbd;;;;0;2026-11-10 17:22:21
+13816;2028-11-11;1;foot;day;0;BE/SO;Adm;O-Fest;;Swiss-Orienteering;Tbd;Tbd;;;;0;2026-11-10 17:27:04
+13817;2028-11-17;1;foot;day;0;BE/SO;Adm;Zentralkurs;;Swiss-Orienteering;Tbd;Tbd;;;;0;2026-11-10 17:28:10
+13818;2028-11-18;1;foot;day;0;BE/SO;Adm;Zentralkurs;;Swiss-Orienteering;Tbd;Tbd;;;;0;2026-11-10 17:29:14
+13819;2028-11-25;1;foot;day;0;BE/SO;Adm;Veranstaltertagung;;Swiss-Orienteering;Olten;Olten ;;;;0;2026-11-10 17:30:27
+13834;2028-12-24;1;foot;day;0;BE/SO;;Heiliger Morgen Sprint;https://bern-by-night.ch/;Niggli Events / OK Bern by Night;Bern;;;;;0;2026-11-14 16:40:21
